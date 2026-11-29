@@ -1,9 +1,9 @@
 <!-- GENERATED FILE - DO NOT EDIT DIRECTLY -->
-<!-- Generated on: 2026-11-28 05:44:21 -->
+<!-- Generated on: 2026-11-29 04:52:44 -->
 
 # High-Value Bounties (Over 1,000 ERG)
 
-*Report generated: 2026-11-28 05:44:21 UTC*
+*Report generated: 2026-11-29 04:52:44 UTC*
 
 Total high-value bounties: **39**
 
