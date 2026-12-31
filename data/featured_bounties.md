@@ -1,5 +1,5 @@
 <!-- GENERATED FILE - DO NOT EDIT DIRECTLY -->
-<!-- Generated on: 2026-12-30 04:24:18 -->
+<!-- Generated on: 2026-12-31 04:35:00 -->
 
 # Featured Bounties
 
@@ -18,7 +18,7 @@
 
 | Date | Open Bounties | Total Value |
 |------|--------------|-------------|
-| [Dec 30, 2026](/data/all.md#all-bounties) | 99 | 41,533.36 ERG |
+| [Dec 31, 2026](/data/all.md#all-bounties) | 99 | 41,532.02 ERG |
 
 
 
